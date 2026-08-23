@@ -205,3 +205,8 @@ For now, the plan is simple:
 > **Develop a little. Think a lot. Write about it. Repeat.**
 
 Let's see where this takes us.
+
+## Repository
+
+The source code is available in the
+[okoze-pre repository](https://github.com/kepaxy/okoze-pre).
