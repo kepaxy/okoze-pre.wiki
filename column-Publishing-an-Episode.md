@@ -121,3 +121,81 @@ jobs:
 
       - name: Deploy
         uses: actions/deploy-pages@v4
+````
+
+This workflow is only a starting point.
+
+The exact configuration may need to be adjusted as the project develops.
+
+## One Problem
+
+There is an important detail.
+
+If every episode is deployed to the same GitHub Pages site, deploying `episode-002` could replace the application from `episode-001`.
+
+We want to keep all previous episodes available.
+
+Therefore, the final deployment mechanism needs to preserve the applications for previous episodes, for example:
+
+```
+/episode-001/
+/episode-002/
+/episode-003/
+```
+
+This means that the deployment process will need to copy the tagged source into an episode-specific directory before publishing it.
+
+This is a small problem, but it is exactly the kind of problem I want to encounter and solve during this project.
+
+## The Goal
+
+The final result should look something like this:
+
+```
+GitHub Wiki
+     │
+     ├── Episode 001
+     │      │
+     │      ├── Source Code → tag: episode-001
+     │      │
+     │      └── Live Demo
+     │             ↓
+     │        GitHub Pages
+     │             ↓
+     │        /episode-001/
+     │
+     ├── Episode 002
+     │      │
+     │      ├── Source Code → tag: episode-002
+     │      │
+     │      └── Live Demo
+     │             ↓
+     │        /episode-002/
+     │
+     └── ...
+```
+
+This will allow an article to point to the exact source code and executable application that belong to that episode.
+
+## Why This Is Useful
+
+The purpose is not simply to put a demo online.
+
+I want each episode to be reproducible.
+
+A reader should be able to:
+
+1. Read the development story.
+2. Try the application.
+3. Look at the source code.
+4. Compare it with the previous episode.
+5. Continue reading to see how the application evolved.
+
+This makes the development history itself part of the project.
+
+## Next Step
+
+Once this mechanism works for `episode-001`, I can use the same mechanism for later episodes.
+
+The infrastructure will then be ready before the actual series gets too far.
+
