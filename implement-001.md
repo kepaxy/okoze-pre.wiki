@@ -34,7 +34,7 @@ The code at the beginning of this episode is tagged as:
 `episode-001`
 
 The source code can be found in the
-[okoze-pre repository](https://github.com/kibi2/okoze-pre/tree/episode-001).
+[okoze-pre repository](https://github.com/kepaxy/okoze-pre/tree/episode-001).
 
 At this point the application is only a minimal web application.
 
@@ -80,4 +80,4 @@ The next step will be to draw a 9×9 Sudoku grid on the Canvas.
 
 The code for this stage is available at:
 
-[episode-001](https://github.com/kibi2/okoze-pre/tree/episode-001)
+[episode-001](https://github.com/kepaxy/okoze-pre/tree/episode-001)
