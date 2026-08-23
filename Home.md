@@ -8,3 +8,8 @@ This wiki is the development log for the okoze project.
 * [Development Environment](Development-Environment)
 * [Setting Up the Development Environment](Setting-Up-the-Development-Environment)
 * [implement 1](implement-001)
+
+## Column
+
+* [Publishing an Episode as a Web App with GitHub Pages](column-Publishing-an-Episode)
+
