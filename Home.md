@@ -4,4 +4,5 @@ This wiki is the development log for the okoze project.
 
 ## Table of Contents
 
-- [Episode 001 - Motivation and Plan](Episode-001---Motivation-and-Plan)
+* [Episode 001 - Motivation and Plan](Episode-001---Motivation-and-Plan)
+* [Development Environment](Development Environment)
