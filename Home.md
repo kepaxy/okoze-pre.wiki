@@ -2,14 +2,14 @@
 
 This wiki is the development log for the okoze project.
 
-## Table of Contents
+## Episodes
 
-* [Episode 001 - Motivation and Plan](episode-001)
+* [Motivation and Plan](episode-001)
 * [Development Environment](episode-002)
 * [Setting Up the Development Environment](episode-003)
-* [implement 1](episode-004)
+* [Implementation 1: Paste an Image into Canvas](episode-004)
 
-## Column
+## Columns
 
 * [Publishing an Episode as a Web App with GitHub Pages](column-001)
 
