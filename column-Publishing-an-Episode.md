@@ -140,3 +140,124 @@ jobs:
 
       - name: Deploy
         uses: actions/deploy-pages@v4
+````
+
+I can now open GitHub Actions, select `Deploy Episode`, specify `episode-001`, and run the workflow.
+
+The application is then available at:
+
+```
+https://kibi2.github.io/okoze-pre/episode-001/
+```
+
+## Why Use a Manually Triggered Workflow?
+
+At first, I considered automatically deploying whenever an `episode-*` tag was pushed.
+
+That would be convenient, but there is a problem.
+
+The deployment process needs to preserve the applications from previous episodes.
+
+If `episode-002` is deployed, I do not want the application from `episode-001` to disappear.
+
+For this reason, I decided to keep the first version of the deployment process simple and explicit.
+
+I can choose which episode to publish from the GitHub Actions interface.
+
+This also gives me an opportunity to experiment with the deployment process before automating it.
+
+## A Problem to Solve
+
+The current workflow is not yet the final solution.
+
+The workflow creates a new Pages artifact every time it runs.
+
+Therefore, if I deploy `episode-002`, the previous `episode-001` deployment will not automatically remain available.
+
+Ideally, I want the final site to look like this:
+
+```
+/episode-001/
+/episode-002/
+/episode-003/
+...
+```
+
+Each directory should contain the application corresponding to that episode's Git tag.
+
+This means that the deployment process will eventually need to collect the applications from all published episodes, or otherwise preserve the previously published episodes.
+
+I will solve this problem when it becomes necessary.
+
+## The Goal
+
+The final result should look something like this:
+
+```
+GitHub Wiki
+     │
+     ├── Episode 001
+     │      │
+     │      ├── Source Code → tag: episode-001
+     │      │
+     │      └── Live Demo
+     │             ↓
+     │        GitHub Pages
+     │             ↓
+     │        /episode-001/
+     │
+     ├── Episode 002
+     │      │
+     │      ├── Source Code → tag: episode-002
+     │      │
+     │      └── Live Demo
+     │             ↓
+     │        GitHub Pages
+     │             ↓
+     │        /episode-002/
+     │
+     └── ...
+```
+
+This will allow an article to point to the exact source code and executable application that belong to that episode.
+
+## Why This Is Useful
+
+The purpose is not simply to put a demo online.
+
+I want each episode to be reproducible.
+
+A reader should be able to:
+
+1. Read the development story.
+2. Try the application.
+3. Look at the source code.
+4. Compare it with the previous episode.
+5. Continue reading to see how the application evolved.
+
+The source code and the live application should therefore represent the same stage of development.
+
+This makes the development history itself part of the project.
+
+## Next Step
+
+The basic mechanism now works for `episode-001`.
+
+The next question is how to preserve all previous episodes when new episodes are published.
+
+For now, this is deliberately left as a future problem.
+
+This is also part of the development process of okoze:
+
+```
+try something
+    ↓
+find a problem
+    ↓
+think about the next design
+    ↓
+implement it
+```
+
+I do not want to solve every future problem in advance.
+
