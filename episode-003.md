@@ -1,4 +1,9 @@
+
+
 # Setting Up the Development Environment
+
+* [x]
+* [ ]
 
 Now that the development environment has been decided, let's actually set it up.
 
