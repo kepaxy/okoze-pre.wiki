@@ -38,8 +38,8 @@ My long-term idea is to build a small puzzle framework and add different logical
 
 The application itself would provide common functions such as:
 
-* displaying and editing puzzle data
-* drawing the puzzle
+* importing, displaying, and editing puzzle images
+* rendering the puzzle
 * saving and loading puzzles
 * undo and redo
 * common user-interface functions
@@ -121,32 +121,6 @@ More importantly, I will actually **use them while developing okoze**.
 
 ---
 
-## How the development will proceed
-
-The first few episodes will establish the foundation of the project.
-
-The first episode defines the overall requirements and goals for okoze.
-
-The second episode will be about choosing the development environment and establishing the basic specifications.
-
-The third episode will actually build that development environment from scratch.
-
-Then, in the fourth episode, I will start the development cycle itself:
-
-> **Design → Test → Implement**
-
-From there on, the series will follow the actual development of okoze.
-
-The exact order may change as the project develops.
-
-That is intentional.
-
-I do not want to write a complete development plan in advance and then pretend that nothing changed.
-
-I want the development record to show the decisions that were actually made.
-
----
-
 ## This is an experiment
 
 I do not know exactly where this project will go.
@@ -177,13 +151,13 @@ Let's see where this takes us.
 
 When the application is eventually completed, I may give it a different product name.
 
-The name comes from a fish called **onio-koze** (オニオコゼ), whose scientific name is *Inimicus japonicus*. Its English common name is **devil stinger**.
+The name comes from a fish called **oni-okoze** (オニオコゼ), whose scientific name is *Inimicus japonicus*. Its English common name is **devil stinger**.
 
 It is not a particularly beautiful fish, but it is known in Japan as a delicious and highly prized fish.
 
 I happened to have several books about fish on my bookshelf, since I like fish.
 
-One day I was flipping through one of them looking for a suitable name for the project, and I came across the onio-koze.
+One day I was flipping through one of them looking for a suitable name for the project, and I came across the oni-okoze.
 
 It seemed like an appropriate name for a software project.
 
