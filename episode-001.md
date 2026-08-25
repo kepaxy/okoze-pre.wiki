@@ -1,5 +1,11 @@
 # Motivation and Plan
 
+## Test Cases
+
+* [x] The project can be edited in VS Code.
+* [ ] The Web Server can be started, and a Canvas with a shape is displayed in the browser.
+* [x] The project can be committed and pushed to the GitHub repository.
+
 ## Why am I starting this series?
 
 The idea behind **okoze** is simple:
