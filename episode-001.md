@@ -8,7 +8,7 @@ The idea behind **okoze** is simple:
 
 I actually want to use such an application myself. There are many pencil puzzles that I enjoy solving on paper, and I would like to explore what happens when they become digital.
 
-Solving a puzzle slowly with paper and pencil is enjoyable in its own way. But digitalizing a puzzle can add new possibilities as well: easier editing, saving and sharing, different ways of displaying the puzzle, and perhaps eventually things that would be difficult to do on paper.
+Solving a puzzle slowly with paper and pencil is enjoyable in its own way. But digitalizing a puzzle can add new possibilities as well: easier editing, saving, different ways of displaying the puzzle, and perhaps eventually things that would be difficult to do on paper.
 
 Who knows? Perhaps one day something like okoze might even be usable through smart glasses.
 
@@ -58,40 +58,6 @@ This gives me a concrete application to build, while also giving me an interesti
 There is no particular reason to finish it quickly.
 
 In fact, I deliberately want to develop it slowly.
-
----
-
-## What does "30 days" mean?
-
-The original idea behind this project was:
-
-> **Build an application in 30 days.**
-
-I still like the idea, but I no longer interpret it as thirty consecutive days of development.
-
-I have other open-source projects, and I want to continue working on them as well.
-
-Instead, I think of **30 days as the approximate amount of actual development time**.
-
-The development may be spread over a much longer period.
-
-For example:
-
-```text
-about 30 days of actual development
-            ↓
-     many episodes
-            ↓
-      a longer period
-            ↓
-          okoze v1
-```
-
-The slow pace is intentional.
-
-I am not trying to optimize the development schedule.
-
-I want to have enough time to think about the decisions I make, and to record what I learn along the way.
 
 ---
 
@@ -213,11 +179,13 @@ When the application is eventually completed, I may give it a different product 
 
 The name comes from a fish called **onio-koze** (オニオコゼ), whose scientific name is *Inimicus japonicus*. Its English common name is **devil stinger**.
 
+It is not a particularly beautiful fish, but it is known in Japan as a delicious and highly prized fish.
+
 I happened to have several books about fish on my bookshelf, since I like fish.
 
 One day I was flipping through one of them looking for a suitable name for the project, and I came across the onio-koze.
 
-It seemed like a good name.
+It seemed like an appropriate name for a software project.
 
 So **okoze** it became.
 
@@ -226,4 +194,5 @@ So **okoze** it became.
 ## Repository
 
 The source code is available in the
-[[okoze-pre repository](https://github.com/kepaxy/okoze-pre)](https://github.com/kepaxy/okoze-pre).
+[okoze-pre repository](https://github.com/kepaxy/okoze-pre).
+
