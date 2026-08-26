@@ -17,9 +17,9 @@ The first feature is very simple:
 Before starting the implementation, I write down the tests that will tell me whether the environment is ready.
 
 ```text
-🔴 VS Codeでプロジェクトの編集ができる
-🔴 Web Serverを起動し、ブラウザにCanvasと図形が表示される
-🔴 GitHub repositoryにプロジェクト内容が表示される
+🔴 The project can be edited in VS Code
+🔴 The Web Server can be started and the Canvas and a shape can be displayed in the browser
+🔴 The project contents can be viewed in the GitHub repository
 ```
 
 These tests are intentionally simple.
@@ -51,84 +51,113 @@ For reference, my environment is:
 * Chromium: ...
 * Git: ...
 
-I may also use some Visual Studio Code extensions.
-
-The extensions I use are not requirements for this project. Readers can use whatever tools they prefer.
+I also use some Visual Studio Code extensions, but these are not requirements for the project. Readers can use whatever extensions they prefer.
 
 The same applies to the operating system, IDE, and browser.
 
 ## Creating the repository
 
-I first create a new repository on GitHub and then clone it to my development machine.
+First, I create an empty repository on GitHub.
 
-I will keep the initial project very small.
+I then clone the repository to my development machine.
 
-The first version only needs a few files:
+At this point, the repository contains no application code yet.
 
-```text
-okoze/
-├── index.html
-├── main.js
-└── style.css
-```
-
-There is no build system or framework at this point.
-
-I want to start with the smallest possible working application.
+That's all I need to do here.
 
 ## Creating the first page
 
-The first `index.html` contains a canvas element and loads the JavaScript program.
+I open the cloned project in Visual Studio Code.
 
-The JavaScript program obtains the canvas context and draws a simple shape.
+I create three files:
 
-At this point, the shape itself is not important.
+```text
+index.html
+main.js
+style.css
+```
 
-The purpose is simply to verify that the browser can execute my program and that I can draw something on the canvas.
+There is no framework or build system.
 
-For example, the first program might draw a rectangle.
+The first `index.html` contains a canvas element and loads `main.js`.
+
+`main.js` obtains the canvas context and draws a simple shape.
+
+`style.css` contains the minimum CSS needed for the page.
+
+The complete initial code is:
+
+### `index.html`
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>okoze</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="canvas" width="400" height="300"></canvas>
+  <script src="main.js"></script>
+</body>
+</html>
+```
+
+### `main.js`
+
+```javascript
+const canvas = document.getElementById("canvas");
+const ctx = canvas.getContext("2d");
+
+ctx.strokeRect(50, 50, 300, 200);
+```
+
+### `style.css`
+
+```css
+body {
+  margin: 20px;
+}
+```
+
+The code is deliberately simple.
+
+At this point, I only want to confirm that I can create and edit the project using Visual Studio Code.
+
+The first test is now green:
+
+```text
+🟢 The project can be edited in VS Code
+```
 
 ## Starting the development server
 
-I start Live Server from Visual Studio Code.
+Next, I start Live Server from Visual Studio Code.
 
-The application can then be opened in Chromium through the local development server.
+The application opens in Chromium.
 
-If everything is working, the browser displays the canvas and the test shape.
+The browser displays the Canvas and the rectangle drawn by `main.js`.
 
-This is enough for the second test to pass.
+The second test is now green:
 
 ```text
-🔴 VS Codeでプロジェクトの編集ができる
-🟢 Web Serverを起動し、ブラウザにCanvasと図形が表示される
-🔴 GitHub repositoryにプロジェクト内容が表示される
+🟢 The Web Server can be started and the Canvas and a shape can be displayed in the browser
 ```
-
-The first test is also satisfied simply by editing the project files in VS Code.
 
 ## Committing the project
 
-Next, I commit the project to Git and push it to the GitHub repository.
+Finally, I commit the project to Git and push it to the GitHub repository.
 
-The repository should now contain the same project that I have been running locally.
+The project files are now visible in the repository.
 
-This gives me the third test:
-
-```text
-🔴 VS Codeでプロジェクトの編集ができる
-🟢 Web Serverを起動し、ブラウザにCanvasと図形が表示される
-🟢 GitHub repositoryにプロジェクト内容が表示される
-```
-
-And finally:
+The third test is now green:
 
 ```text
-🟢 VS Codeでプロジェクトの編集ができる
-🟢 Web Serverを起動し、ブラウザにCanvasと図形が表示される
-🟢 GitHub repositoryにプロジェクト内容が表示される
+🟢 The project contents can be viewed in the GitHub repository
 ```
 
-All tests are now green.
+All three tests have passed.
 
 ## The first feature is complete
 
@@ -138,11 +167,11 @@ It is a very small environment, but that is exactly what I wanted.
 
 There is no framework, build system, or complicated development server.
 
-I can edit the source code, run it in a browser, draw something on a canvas, and commit the result to GitHub.
+I can edit the source code, run it in a browser, draw something on a Canvas, and commit the result to GitHub.
 
 That is enough to start developing okoze.
 
-This is also my first example of the development process I described in the first episode:
+This is also the first practical example of the development process I described in the first episode:
 
 ```text
 write a small specification
@@ -160,17 +189,13 @@ But from the next episode onward, I can use this environment to start working on
 
 ## Source code and live demo
 
-The source code for this episode is available in the GitHub repository with the tag:
+The source code for this episode is available in the GitHub repository.
 
-```text
-episode-003
-```
+The state described in this episode is tagged:
+
+`episode-003`
 
 A live demo is also available on GitHub Pages.
 
 > **Live demo:** [okoze episode-003](...)
-
-The live demo is intentionally very simple.
-
-It only demonstrates that the development environment is working and that a canvas can be displayed and used from JavaScript.
 
