@@ -1,117 +1,176 @@
-
-
 # Setting Up the Development Environment
 
-Now that the development environment has been decided, let's actually set it up.
+This is the first episode in which I actually start developing okoze.
 
-The goal of this episode is not to build okoze.
+In the previous episode, I decided on the development environment.
 
-The goal is simply to create a minimal web application and make sure that we can edit it, run it in a browser, and debug it.
+Now I will set it up and make sure that it works.
 
-## 1. Create the Project Directory
+I will also start applying the development process described in the first episode.
 
-First, create a directory for the project.
+## What I will implement
+
+The first feature is very simple:
+
+> 🟧 Development environment
+
+Before starting the implementation, I write down the tests that will tell me whether the environment is ready.
 
 ```text
-okoze-pre/
-````
-
-Open this directory with Visual Studio Code.
-
-At this point, there is no framework, build system, or other complicated setup.
-
-## 2. Create an HTML File
-
-Create a file named `index.html`.
-
-The initial HTML is deliberately minimal.
-
-```html
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>okoze</title>
-</head>
-<body>
-  <h1>okoze</h1>
-</body>
-</html>
+🔴 VS Codeでプロジェクトの編集ができる
+🔴 Web Serverを起動し、ブラウザにCanvasと図形が表示される
+🔴 GitHub repositoryにプロジェクト内容が表示される
 ```
 
-## 3. Run the Application
+These tests are intentionally simple.
 
-Install the **Live Server** extension for Visual Studio Code.
+I am not trying to build a complete development environment. I only need enough to start developing the application.
 
-Open `index.html` and start Live Server.
+## My development environment
 
-The page should open in the browser.
+The development environment is the one I described in the previous episode.
 
-At this point, we have a working web application.
+I use:
 
-It does not do anything useful yet, but that is enough for now.
+| Purpose              | Tool               |
+| -------------------- | ------------------ |
+| Development machine  | Mac mini M4        |
+| IDE                  | Visual Studio Code |
+| Browser              | Chromium           |
+| Development server   | Live Server        |
+| Programming language | JavaScript         |
+| Graphics             | Canvas API         |
+| Version control      | Git / GitHub       |
 
-## 4. Check the Developer Tools
+The exact versions are not particularly important for this project.
 
-Open the browser's Developer Tools.
+For reference, my environment is:
 
-The Console is particularly useful during development.
+* macOS: ...
+* Visual Studio Code: ...
+* Chromium: ...
+* Git: ...
 
-For example, add the following JavaScript:
+I may also use some Visual Studio Code extensions.
 
-```javascript
-console.log("Hello, okoze!");
+The extensions I use are not requirements for this project. Readers can use whatever tools they prefer.
+
+The same applies to the operating system, IDE, and browser.
+
+## Creating the repository
+
+I first create a new repository on GitHub and then clone it to my development machine.
+
+I will keep the initial project very small.
+
+The first version only needs a few files:
+
+```text
+okoze/
+├── index.html
+├── main.js
+└── style.css
 ```
 
-Reload the page and check that the message appears in the Console.
+There is no build system or framework at this point.
 
-This confirms that we can use the browser's Developer Tools to inspect what is happening in the application.
+I want to start with the smallest possible working application.
 
-## 5. Add a Canvas
+## Creating the first page
 
-Next, add a Canvas element to the page.
+The first `index.html` contains a canvas element and loads the JavaScript program.
 
-```html
-<canvas id="canvas" width="800" height="600"></canvas>
+The JavaScript program obtains the canvas context and draws a simple shape.
+
+At this point, the shape itself is not important.
+
+The purpose is simply to verify that the browser can execute my program and that I can draw something on the canvas.
+
+For example, the first program might draw a rectangle.
+
+## Starting the development server
+
+I start Live Server from Visual Studio Code.
+
+The application can then be opened in Chromium through the local development server.
+
+If everything is working, the browser displays the canvas and the test shape.
+
+This is enough for the second test to pass.
+
+```text
+🔴 VS Codeでプロジェクトの編集ができる
+🟢 Web Serverを起動し、ブラウザにCanvasと図形が表示される
+🔴 GitHub repositoryにプロジェクト内容が表示される
 ```
 
-We can then obtain the Canvas context with JavaScript.
+The first test is also satisfied simply by editing the project files in VS Code.
 
-```javascript
-const canvas = document.getElementById("canvas");
-const ctx = canvas.getContext("2d");
+## Committing the project
+
+Next, I commit the project to Git and push it to the GitHub repository.
+
+The repository should now contain the same project that I have been running locally.
+
+This gives me the third test:
+
+```text
+🔴 VS Codeでプロジェクトの編集ができる
+🟢 Web Serverを起動し、ブラウザにCanvasと図形が表示される
+🟢 GitHub repositoryにプロジェクト内容が表示される
 ```
 
-At this point, the application has a Canvas that we can draw on.
+And finally:
 
-## 6. Draw Something
-
-Let's draw a simple rectangle.
-
-```javascript
-ctx.strokeRect(10, 10, 100, 100);
+```text
+🟢 VS Codeでプロジェクトの編集ができる
+🟢 Web Serverを起動し、ブラウザにCanvasと図形が表示される
+🟢 GitHub repositoryにプロジェクト内容が表示される
 ```
 
-If the rectangle appears in the browser, the basic graphics environment is working.
+All tests are now green.
 
-## What We Have Done
+## The first feature is complete
 
-We now have a minimal development environment consisting of:
+The development environment is now ready.
 
-* Visual Studio Code
-* Live Server
-* a web browser
-* HTML
-* JavaScript
-* Canvas API
-* browser Developer Tools
+It is a very small environment, but that is exactly what I wanted.
 
-There is still very little code.
+There is no framework, build system, or complicated development server.
 
-That is intentional.
+I can edit the source code, run it in a browser, draw something on a canvas, and commit the result to GitHub.
 
-Before adding frameworks or libraries, I want to make sure that the smallest possible application works.
+That is enough to start developing okoze.
 
-The next step is to start implementing okoze.
+This is also my first example of the development process I described in the first episode:
+
+```text
+write a small specification
+        ↓
+write test cases
+        ↓
+implement
+        ↓
+Red → Green
+```
+
+The actual application has barely started yet.
+
+But from the next episode onward, I can use this environment to start working on okoze itself.
+
+## Source code and live demo
+
+The source code for this episode is available in the GitHub repository with the tag:
+
+```text
+episode-003
+```
+
+A live demo is also available on GitHub Pages.
+
+> **Live demo:** [okoze episode-003](...)
+
+The live demo is intentionally very simple.
+
+It only demonstrates that the development environment is working and that a canvas can be displayed and used from JavaScript.
 
