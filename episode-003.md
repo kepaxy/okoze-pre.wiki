@@ -116,8 +116,13 @@ ctx.strokeRect(50, 50, 300, 200);
 ```css
 body {
   margin: 20px;
+  background: #eee;
 }
-```
+
+canvas {
+  background: white;
+  border: 1px solid #999;
+}```
 
 The code is deliberately simple.
 
