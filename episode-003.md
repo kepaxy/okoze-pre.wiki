@@ -46,10 +46,10 @@ The exact versions are not particularly important for this project.
 
 For reference, my environment is:
 
-* macOS: ...
-* Visual Studio Code: ...
-* Chromium: ...
-* Git: ...
+* macOS: Tahoe 26.5.2
+* Visual Studio Code: 1.133.0
+* Chromium: 151.0.7922.137
+* Git: 2.50.1
 
 I also use some Visual Studio Code extensions, but these are not requirements for the project. Readers can use whatever extensions they prefer.
 
