@@ -145,6 +145,29 @@ The second test is now green:
 🟢 The Web Server can be started and the Canvas and a shape can be displayed in the browser
 ```
 
+While looking at the result, I notice something else.
+
+The Canvas is currently a fixed size. Eventually, I will want it to fill the available window and respond when the window is resized.
+
+So I add two more tests:
+
+```text
+🔴 The Canvas can fill the available window
+🔴 The Canvas can be resized when the window size changes
+```
+
+I could implement these now.
+
+But I won't.
+
+This episode is about setting up the development environment. I will record these as tests and leave them for a later episode.
+
+If I start implementing every little thing I happen to notice, the list of things to do will keep growing, and the series may end right here.
+
+For now, these tests remain red.
+
+This is one of the useful aspects of the development process: **a newly discovered requirement does not necessarily mean that I have to implement it immediately.**
+
 ## Committing the project
 
 Finally, I commit the project to Git and push it to the GitHub repository.
@@ -157,7 +180,16 @@ The third test is now green:
 🟢 The project contents can be viewed in the GitHub repository
 ```
 
-All three tests have passed.
+The three original tests have passed.
+
+The two new tests remain open:
+
+```text
+🔴 The Canvas can fill the available window
+🔴 The Canvas can be resized when the window size changes
+```
+
+They are now recorded as work for a later episode.
 
 ## The first feature is complete
 
@@ -182,6 +214,12 @@ implement
         ↓
 Red → Green
 ```
+
+There is another important point here.
+
+During development, I discovered two additional requirements. Instead of immediately implementing them, I recorded them as tests and kept working on the original feature.
+
+This gives me a simple way to keep the scope of an episode under control.
 
 The actual application has barely started yet.
 
