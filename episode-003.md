@@ -231,11 +231,9 @@ But from the next episode onward, I can use this environment to start working on
 
 ## Source code and live demo
 
-The source code for this episode is available in the GitHub repository.
+The source code for this episode is tagged `episode-003`.
 
-The state described in this episode is tagged:
-
-`episode-003`
+> **Code:** [episode-003](https://github.com/kepaxy/okoze-pre/tree/episode-003)
 
 When a Git tag is pushed, a GitHub Actions workflow publishes the source code associated with that tag to GitHub Pages.
 
