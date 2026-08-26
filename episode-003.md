@@ -237,7 +237,11 @@ The state described in this episode is tagged:
 
 `episode-003`
 
-A live demo is also available on GitHub Pages.
+When a Git tag is pushed, a GitHub Actions workflow publishes the source code associated with that tag to GitHub Pages.
 
-> **Live demo:** [okoze episode-003](...)
+The live demo for this episode is therefore available at:
 
+> **Live demo:** [okoze episode-003](https://kepaxy.github.io/okoze-pre/episode-003/)
+
+If you are interested in how this works, see
+`.github/workflows/deploy-pages.yml` in the repository.
