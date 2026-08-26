@@ -122,7 +122,8 @@ body {
 canvas {
   background: white;
   border: 1px solid #999;
-}```
+}
+```
 
 The code is deliberately simple.
 
