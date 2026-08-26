@@ -12,15 +12,13 @@ I will also start applying the development process described in the first episod
 
 The first feature is very simple:
 
-> 🟧 Development environment
+    🟧 Development environment
 
 Before starting the implementation, I write down the tests that will tell me whether the environment is ready.
 
-```text
-🔴 The project can be edited in VS Code
-🔴 The Web Server can be started and the Canvas and a shape can be displayed in the browser
-🔴 The project contents can be viewed in the GitHub repository
-```
+    🔴 The project can be edited in VS Code
+    🔴 The Web Server can be started and the Canvas and a shape can be displayed in the browser
+    🔴 The project contents can be viewed in the GitHub repository
 
 These tests are intentionally simple.
 
