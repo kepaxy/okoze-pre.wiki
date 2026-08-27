@@ -1,11 +1,5 @@
 # Motivation and Plan
 
-## Test Cases
-
-* [x] The project can be edited in VS Code.
-* [ ] The Web Server can be started, and a Canvas with a shape is displayed in the browser.
-* [x] The project can be committed and pushed to the GitHub repository.
-
 ## Why am I starting this series?
 
 The idea behind **okoze** is simple:
@@ -14,7 +8,8 @@ The idea behind **okoze** is simple:
 
 I actually want to use such an application myself. There are many pencil puzzles that I enjoy solving on paper, and I would like to explore what happens when they become digital.
 
-Solving a puzzle slowly with paper and pencil is enjoyable in its own way. But digitalizing a puzzle can add new possibilities as well: easier editing, saving, different ways of displaying the puzzle, and perhaps eventually things that would be difficult to do on paper.
+~~Solving a puzzle slowly with paper and pencil is enjoyable in its own way. But digitalizing a puzzle can add new possibilities as well: easier editing, saving, different ways of displaying the puzzle, and perhaps eventually things that would be difficult to do on paper.~~
+紙に書かれたパズルを鉛筆と消しゴムを使ってゆっくりと解いて行くのはそれなりに楽しいです。しかしパズルをデジタル化すると新しい可能性も生まれます。簡単にredo/undoができる。何度消しゴムを使っても紙が破れない。間違っているのに解けたと思っていないか。一度解けた問題も再チャレンジしてタイムトライアル。また違った楽しみ方が増えます。
 
 Who knows? Perhaps one day something like okoze might even be usable through smart glasses.
 
