@@ -205,7 +205,7 @@ They are now recorded as work for a later episode.
 
 ## The first feature is complete
 
-これで最初の機能"🟧 1A Development environment"は完成しました。変更をcommitしてpushして完了です。
+これで最初の機能"🟧 1A Development environment"は完成しました。変更をcommitしてpushします。GitHubでPRをmainにmergeして完了です。
 
 The development environment is now ready.
 
