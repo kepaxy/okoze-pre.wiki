@@ -125,7 +125,7 @@ This series is mainly about software development by an individual developer, or 
 簡単にまとめると次の様になります。
 
 * これから行うことを文章にする
-* 文章に書いてあることを行う
+* そして文章に書いてあることを行う
 
 More importantly, I will actually **use them while developing okoze**.
 
