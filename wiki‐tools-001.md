@@ -1,5 +1,10 @@
 # Publishing an Episode as a Web App with GitHub Pages
 
+    🟧tag "episode-*" がついたcodeをGitHub Pagesにlive demoとして公開する
+    🔴repositoryにtag "episode-*" をつけてpushするとGitHub Pages "live-demo/episode-*" にlive demoを配布する
+    🔴live demoとtagが同期する
+    🔴同時に"live-demo"にindexを作成する
+
 The source code for each episode is stored in the Git repository and marked with a Git tag.
 
 For example:
