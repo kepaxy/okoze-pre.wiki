@@ -129,7 +129,7 @@ At this point, I only want to confirm that I can create and edit the project usi
 
 最初のテストがgreenになったのでcommitしておきます。
 
-これは最初のcommitなので実装している機能の名前もcommitとして残しておきます。
+これは最初のcommitなので実装している機能の名前もcommitしてlogに残しておきます。
 
 ```bash
 git commit --allow-empty -m "🟧 1A1 Development environment"
@@ -145,7 +145,9 @@ The application opens in Chromium.
 
 The browser displays the Canvas and the rectangle drawn by `main.js`.
 
-The second test is now green:
+~~The second test is now green:~~
+
+2番目のテストもgreenになりました。これもcommitしておきます。commit messageはテスト内容です。
 
 ```text
 🟢 The Web Server can be started and the Canvas and a shape can be displayed in the browser
@@ -166,7 +168,9 @@ I could implement these now.
 
 But I won't.
 
-This episode is about setting up the development environment. I will record these as tests and leave them for a later episode.
+~~This episode is about setting up the development environment. I will record these as tests and leave them for a later episode.~~
+
+今実装している機能はテスト環境です。今気づいた内容はcanvasの配置に関することで今実装している機能とは関係ありません。今は記録をするだけに留めておきます。
 
 If I start implementing every little thing I happen to notice, the list of things to do will keep growing, and the series may end right here.
 
@@ -176,7 +180,9 @@ This is one of the useful aspects of the development process: **a newly discover
 
 ## Committing the project
 
-Finally, I commit the project to Git and push it to the GitHub repository.
+~~Finally, I commit the project to Git and push it to the GitHub repository.~~
+
+Finally, I push the project to the GitHub repository.
 
 The project files are now visible in the repository.
 
@@ -198,6 +204,8 @@ The two new tests remain open:
 They are now recorded as work for a later episode.
 
 ## The first feature is complete
+
+これで最初の機能"🟧 1A Development environment"は完成しました。変更をcommitしてpushして完了です。
 
 The development environment is now ready.
 
@@ -231,7 +239,9 @@ The actual application has barely started yet.
 
 But from the next episode onward, I can use this environment to start working on okoze itself.
 
-## Source code and live demo
+~~## Source code and live demo~~
+
+## Source code and live demo and developement workflow
 
 The source code for this episode is tagged `episode-003`.
 
@@ -245,3 +255,6 @@ The live demo for this episode is therefore available at:
 
 If you are interested in how this works, see
 `.github/workflows/deploy-pages.yml` in the repository.
+
+If you are interested in development workflow, see
+`docs/development.md` in the repository.
