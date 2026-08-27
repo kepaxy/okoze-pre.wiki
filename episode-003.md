@@ -125,10 +125,16 @@ The code is deliberately simple.
 
 At this point, I only want to confirm that I can create and edit the project using Visual Studio Code.
 
-The first test is now green:
+~~The first test is now green:~~
 
-```text
-🟢 The project can be edited in VS Code
+最初のテストがgreenになったのでcommitしておきます。
+
+これは最初のcommitなので実装している機能の名前もcommitとして残しておきます。
+
+```bash
+git commit --allow-empty -m "🟧 1A1 Development environment"
+git add -A
+git commit -m "🟢 The project can be edited in VS Code"
 ```
 
 ## Starting the development server
