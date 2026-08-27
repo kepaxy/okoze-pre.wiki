@@ -164,7 +164,11 @@ So, at the beginning of the project, my development environment is:
 
 This is deliberately a small environment.
 
-As the project grows, I expect some of these choices to change.
+~~As the project grows, I expect some of these choices to change.~~
 
-When that happens, I will explain why.
+~~When that happens, I will explain why.~~
+
+プロジェクトが進むにつれて、今までお話しした選択肢のいくつかは変わってくるかもしれません。
+
+もちろん選択肢のメリット・デメリットを分析して変更した理由も説明する予定です。
 
