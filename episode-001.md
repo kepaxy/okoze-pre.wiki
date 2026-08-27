@@ -120,7 +120,12 @@ This is not intended to be a universal software-development methodology. Develop
 
 This series is mainly about software development by an individual developer, or by a small team with relatively loose processes.
 
-I will introduce these ideas when they become relevant.
+~~I will introduce these ideas when they become relevant.~~
+
+簡単にまとめると次の様になります。
+
+* これから行うことを文章にする
+* 文章に書いてあることを行う
 
 More importantly, I will actually **use them while developing okoze**.
 
