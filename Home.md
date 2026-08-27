@@ -9,9 +9,9 @@ This wiki is the development log for the okoze project.
 * [Setting Up the Development Environment](episode-003)
 * [Implementation 1: Paste an Image into Canvas](episode-004)
 
-## Columns
+## Wiki Tools
 
-* [Publishing an Episode as a Web App with GitHub Pages](column-001)
+* [Publishing an Episode as a Web App with GitHub Pages](wiki-tools-001)
 
 ----
 
