@@ -114,14 +114,8 @@ ctx.strokeRect(50, 50, 300, 200);
 ### `style.css`
 
 ```css
-body {
-  margin: 20px;
-  background: #eee;
-}
-
 canvas {
-  background: white;
-  border: 1px solid #999;
+  border: 1px solid black;
 }
 ```
 
