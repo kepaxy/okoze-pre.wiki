@@ -144,7 +144,7 @@ That is intentional.
 
 Rather than pretending to be an expert in an area I am not familiar with, I would like to record what I learn as I go.
 
-Perhaps this will also make the series useful to others who are approaching web development from a different background.
+~~Perhaps this will also make the series useful to others who are approaching web development from a different background.~~
 
 ## Development Environment
 
