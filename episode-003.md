@@ -12,9 +12,9 @@ I will also start applying the development process described in the first episod
 
 The first feature is very simple:
 
-(1A というのはこの機能のIDです)
-
     🟧 1A Development environment
+
+(1A というのはこの機能のIDです)
 
 Before starting the implementation, I write down the tests that will tell me whether the environment is ready.
 
