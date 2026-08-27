@@ -253,8 +253,8 @@ The live demo for this episode is therefore available at:
 
 > **Live demo:** [okoze episode-003](https://kepaxy.github.io/okoze-pre/episode-003/)
 
-If you are interested in how this works, see
-`.github/workflows/deploy-pages.yml` in the repository.
+If you are interested in how this works, see [](wiki-tools-001)
+in the repository.
 
 If you are interested in development workflow, see
 `docs/development.md` in the repository.
