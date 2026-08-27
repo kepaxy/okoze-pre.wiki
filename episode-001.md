@@ -9,6 +9,7 @@ The idea behind **okoze** is simple:
 I actually want to use such an application myself. There are many pencil puzzles that I enjoy solving on paper, and I would like to explore what happens when they become digital.
 
 ~~Solving a puzzle slowly with paper and pencil is enjoyable in its own way. But digitalizing a puzzle can add new possibilities as well: easier editing, saving, different ways of displaying the puzzle, and perhaps eventually things that would be difficult to do on paper.~~
+
 紙に書かれたパズルを鉛筆と消しゴムを使ってゆっくりと解いて行くのはそれなりに楽しいです。しかしパズルをデジタル化すると新しい可能性も生まれます。簡単にredo/undoができる。何度消しゴムを使っても紙が破れない。間違っているのに解けたと思っていないか。一度解けた問題も再チャレンジしてタイムトライアル。また違った楽しみ方が増えます。
 
 Who knows? Perhaps one day something like okoze might even be usable through smart glasses.
@@ -17,7 +18,10 @@ The purpose of this series, however, is not simply to develop a puzzle applicati
 
 I have been developing software for many years, and software development has changed considerably during that time. In particular, AI can now write a substantial part of the actual code.
 
-I would like to explore what software development is like in this environment.
+~~I would like to explore what software development is like in this environment.~~
+
+小規模のプログラム開発をどの様に進めたら良いのかいろいろと迷いがあります。
+そこで実際にプログラム開発を試行錯誤で進めて探って行きます。
 
 So the real subject of this series is **software development itself**.
 
