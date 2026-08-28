@@ -18,7 +18,7 @@ The first feature is very simple:
 
 Before starting the implementation, I write down the tests that will tell me whether the environment is ready.
 
-    🔴 The project can be edited in VS Code
+    🔴 The project can be edited in VSCode
     🔴 The Web Server can be started and the Canvas and a shape can be displayed in the browser
     🔴 The project contents can be viewed in the GitHub repository
 
@@ -32,15 +32,15 @@ The development environment is the one I described in the previous episode.
 
 I use:
 
-| Purpose              | Tool               |
+| Purpose | Tool |
 | -------------------- | ------------------ |
-| Development machine  | Mac mini M4        |
-| IDE                  | Visual Studio Code |
-| Browser              | Chromium           |
-| Development server   | Live Server        |
-| Programming language | JavaScript         |
-| Graphics             | Canvas API         |
-| Version control      | Git / GitHub       |
+| Development machine | Mac mini M4 |
+| IDE | Visual Studio Code |
+| Browser | Chromium |
+| Development server | Live Server |
+| Programming language | JavaScript |
+| Graphics | Canvas API |
+| Version control | Git / GitHub |
 
 The exact versions are not particularly important for this project.
 
@@ -134,7 +134,7 @@ At this point, I only want to confirm that I can create and edit the project usi
 ```bash
 git commit --allow-empty -m "🟧 1A1 Development environment"
 git add -A
-git commit -m "🟢 The project can be edited in VS Code"
+git commit -m "🟢 The project can be edited in VSCode"
 ```
 
 ## Starting the development server
