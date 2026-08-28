@@ -112,6 +112,7 @@ const ctx = canvas.getContext("2d");
 
 ctx.fillRect(50, 50, 300, 200);
 ```
+(AIが最初に提示したコードは矩形の枠線を描くだけでしたが、canvasの枠なのかcanvasに描いた図形なのか一目では区別がつかないため矩形を塗りつぶす様に変更してあります)
 
 ### `style.css`
 
@@ -120,6 +121,7 @@ canvas {
   border: 1px solid black;
 }
 ```
+(AIが最初に提示したコードはcanvasの枠がありませんでした。そのためcanvasがどこにどんな大きさで配置されているのかわかりませんでした。そこでcanvasの枠を表示する様に変更してあります)
 
 The code is deliberately simple.
 
