@@ -1,5 +1,6 @@
 # Motivation and Plan
 
+
 ## Why am I starting this series?
 
 The idea behind **okoze** is simple:
