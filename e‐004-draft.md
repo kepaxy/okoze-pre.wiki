@@ -7,7 +7,7 @@
 ## 全体計画
 
 v0.1.0 で数独に対応する。実装予定機能はこれ。
-詳細は docs/feature.md (features.md が良いか)
+詳細は docs/features.md 
 
 | 🟧 | ID | 内容 | 実装 | 備考 |
 | -- | -- | -- | -- | -- |
