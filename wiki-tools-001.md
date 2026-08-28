@@ -9,13 +9,13 @@ The source code for each episode is stored in the Git repository and marked with
 
 For example:
 
-    episode-001
+    episode-003
 
 I would like readers to be able not only to read the source code, but also to actually run the application corresponding to each episode.
 
 GitHub Pages provides a simple way to do this.
 
-The goal of this experiment is to publish the web application corresponding to the `episode-001` tag.
+The goal of this experiment is to publish the web application corresponding to the `episode-003` tag.
 
 ## What We Want
 
@@ -26,10 +26,11 @@ Ideally, each episode will have two things:
 
 For example:
 
-    Episode 001
+    Episode 003
         ├── Source Code
-        │     └── tag: episode-001
-        │
+|          |      └── tag: episode-003 |
+| --- | --- |
+|          |  |
         └── Live Demo
               └── GitHub Pages
 
@@ -43,15 +44,15 @@ GitHub Pages normally publishes files from a branch or a build process.
 
 However, the purpose of this series is to preserve the state of the application at each episode.
 
-If the application continues to evolve, the current version will no longer represent what was implemented in Episode 001.
+If the application continues to evolve, the current version will no longer represent what was implemented in Episode 003.
 
 Therefore, I want to publish the application from the corresponding Git tag.
 
 For example:
 
-    episode-001 → Episode 001 application
-    episode-002 → Episode 002 application
     episode-003 → Episode 003 application
+    episode-004 → Episode 004 application
+    episode-005 → Episode 005 application
 
 This makes it possible to reproduce the application that was described in an old article.
 
@@ -81,7 +82,7 @@ No custom domain is necessary for this project.
 
 The application can be accessed using the standard GitHub Pages URL.
 
-## Deploying Episode 001
+## Deploying Episode 003
 
 The first version of the deployment workflow is intentionally simple.
 
@@ -89,13 +90,13 @@ Instead of automatically deploying every tag, I decided to make the episode tag 
 
 The workflow checks out the specified tag and copies the application files into an episode-specific directory.
 
-For example, when `episode-001` is specified:
+For example, when `episode-003` is specified:
 
-    episode-001
+    episode-003
          ↓
     checkout
          ↓
-    _site/episode-001/
+    _site/episode-003/
          ↓
     GitHub Pages
 
@@ -110,7 +111,7 @@ on:
       tag:
         description: "Episode tag to deploy"
         required: true
-        default: "episode-001"
+        default: "episode-003"
 
 permissions:
   contents: read
@@ -147,12 +148,12 @@ jobs:
         uses: actions/deploy-pages@v4
 ````
 
-I can now open GitHub Actions, select `Deploy Episode`, specify `episode-001`, and run the workflow.
+I can now open GitHub Actions, select `Deploy Episode`, specify `episode-003`, and run the workflow.
 
 The application is then available at:
 
 ```
-https://kibi2.github.io/okoze-pre/episode-001/
+https://kibi2.github.io/okoze-pre/episode-003/
 ```
 
 ## Why Use a Manually Triggered Workflow?
@@ -163,7 +164,7 @@ That would be convenient, but there is a problem.
 
 The deployment process needs to preserve the applications from previous episodes.
 
-If `episode-002` is deployed, I do not want the application from `episode-001` to disappear.
+If `episode-004` is deployed, I do not want the application from `episode-003` to disappear.
 
 For this reason, I decided to keep the first version of the deployment process simple and explicit.
 
@@ -177,14 +178,14 @@ The current workflow is not yet the final solution.
 
 The workflow creates a new Pages artifact every time it runs.
 
-Therefore, if I deploy `episode-002`, the previous `episode-001` deployment will not automatically remain available.
+Therefore, if I deploy `episode-004`, the previous `episode-003` deployment will not automatically remain available.
 
 Ideally, I want the final site to look like this:
 
 ```
-/episode-001/
-/episode-002/
 /episode-003/
+/episode-004/
+/episode-005/
 ...
 ```
 
@@ -200,27 +201,30 @@ The final result should look something like this:
 
 ```
 GitHub Wiki
-     │
-     ├── Episode 001
-     │      │
-     │      ├── Source Code → tag: episode-001
-     │      │
-     │      └── Live Demo
-     │             ↓
-     │        GitHub Pages
-     │             ↓
-     │        /episode-001/
-     │
-     ├── Episode 002
-     │      │
-     │      ├── Source Code → tag: episode-002
-     │      │
-     │      └── Live Demo
-     │             ↓
-     │        GitHub Pages
-     │             ↓
-     │        /episode-002/
-     │
+|       |
+| --- |
+     ├── Episode 003
+|       |        |
+| --- | --- |
+|       |       ├── Source Code → tag: episode-003 |
+|       |        |
+|       |       └── Live Demo |
+|       |              ↓ |
+|       |         GitHub Pages |
+|       |              ↓ |
+|       |         /episode-003/ |
+|       |  |
+     ├── Episode 004
+|       |        |
+| --- | --- |
+|       |       ├── Source Code → tag: episode-004 |
+|       |        |
+|       |       └── Live Demo |
+|       |              ↓ |
+|       |         GitHub Pages |
+|       |              ↓ |
+|       |         /episode-004/ |
+|       |  |
      └── ...
 ```
 
@@ -246,7 +250,7 @@ This makes the development history itself part of the project.
 
 ## Next Step
 
-The basic mechanism now works for `episode-001`.
+The basic mechanism now works for `episode-003`.
 
 The next question is how to preserve all previous episodes when new episodes are published.
 
