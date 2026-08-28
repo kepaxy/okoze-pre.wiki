@@ -253,11 +253,11 @@ The live demo for this episode is therefore available at:
 
 > **Live demo:** [okoze episode-003](https://kepaxy.github.io/okoze-pre/episode-003/)
 
-If you are interested in how this works, see [](wiki-tools-001)
+If you are interested in how this works, see [Publishing an Episode as a Web App with GitHub Pages](wiki-tools-001)
 in the repository.
 
 If you are interested in development workflow, see
-`docs/development.md` in the repository.
+[`docs/development.md`](https://github.com/kepaxy/okoze-pre/blob/main/docs/development.md) in the repository.
 
 * README, LICENSE
 
