@@ -134,7 +134,7 @@ At this point, I only want to confirm that I can create and edit the project usi
 これは最初のcommitなので実装している機能の名前もcommitしてlogに残しておきます。
 
 ```bash
-git commit --allow-empty -m "🟧 1A1 Development environment"
+git commit --allow-empty -m "🟧 1A Development environment"
 git add -A
 git commit -m "🟢 The project can be edited in VSCode"
 ```
@@ -268,7 +268,7 @@ If you are interested in development workflow, see
 
 ```bash
 $ git log --online -10 --reverse
-aa39123 🟧1A1 feat
+aa39123 🟧1A feat
 ef9c290 🟢test1
 2937c96 🟢test2
 0b4bbac (HEAD -> main, origin/main, origin/HEAD) doc: add README.md, xxxx
