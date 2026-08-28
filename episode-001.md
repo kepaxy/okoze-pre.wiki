@@ -179,10 +179,11 @@ It seemed like an appropriate name for a software project.
 
 So **okoze** it became.
 
----
+(repositoryはまだ空っぽなので、次は不要)
+~~---~~
 
-## Repository
+~~## Repository~~
 
-The source code is available in the
-[okoze-pre repository](https://github.com/kepaxy/okoze-pre).
+~~The source code is available in the~~
+~~[okoze-pre repository](https://github.com/kepaxy/okoze-pre).~~
 
