@@ -122,16 +122,22 @@ This series is mainly about software development by an individual developer, or 
 
 ~~I will introduce these ideas when they become relevant.~~
 
-簡単にまとめると次の様になります。
+codeを書く時にすることを簡単にまとめてみます。
 
-* これから行うことを文章にする
-* そして文章に書いてあることを行う
+* これから実装することを文章にする
+* そして文章に書いてあることを実装する
+* 文章に書いてないことは実装しない
+
+もちろんこれはcodeを書く時の手順です。
+実装することを文章にする、ことを文章にする、ことを文章にする...となってはいつまでたってもコードは書けません。
 
 More importantly, I will actually **use them while developing okoze**.
 
 ---
 
 ## This is an experiment
+
+okozeの開発方法は今までやってきたこともありますし、新しい試みもあります。開発方法自体も試行錯誤です。プロジェクトが進むに従って開発方法の追加変更削除は適宜実施するつもりです。
 
 I do not know exactly where this project will go.
 
