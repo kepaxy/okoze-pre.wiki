@@ -247,23 +247,22 @@ But from the next episode onward, I can use this environment to start working on
 
 The source code for this episode is tagged `episode-003`.
 
-> **Code:** [episode-003](https://github.com/kepaxy/okoze-pre/tree/episode-003)
+> **Code:** [episode-003](https://github.com/kibi2/okoze/tree/episode-003)
 
 When a Git tag is pushed, a GitHub Actions workflow publishes the source code associated with that tag to GitHub Pages.
 
 The live demo for this episode is therefore available at:
 
-> **Live demo:** [okoze episode-003](https://kepaxy.github.io/okoze-pre/episode-003/)
+> **Live demo:** [okoze episode-003](https://kibi2.github.io/okoze/episode-003/)
 
-If you are interested in how this works, see [Publishing an Episode as a Web App with GitHub Pages](wiki-tools-001)
-in the repository.
+If you are interested in how this works, see [Publishing an Episode as a Web App with GitHub Pages](wiki-tools-001).
 
-If you are interested in development workflow, see
-[`docs/development.md`](https://github.com/kepaxy/okoze-pre/blob/main/docs/development.md) in the repository.
-
-* README, LICENSE
+## README, LICENSE
 
 最後にREADME.mdとLICENSE.mdを追加します。MIT LICENSEです。
+
+## 最後に
+
 最終的にgit logは次の様になりました。 (実際の出力と差し替え)
 
 ```bash
@@ -273,4 +272,9 @@ ef9c290 🟢test1
 2937c96 🟢test2
 0b4bbac (HEAD -> main, origin/main, origin/HEAD) doc: add README.md, xxxx
 ```
+
+comment:
+次はこれを完成させます。
+[Publishing an Episode as a Web App with GitHub Pages](wiki-tools-001).
+
 
