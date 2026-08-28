@@ -258,3 +258,18 @@ in the repository.
 
 If you are interested in development workflow, see
 `docs/development.md` in the repository.
+
+* README, LICENSE
+
+最後にREADME.mdとLICENSE.mdを追加します。MIT LICENSEです。
+最終的にgit logは次の様になりました。
+
+```bash
+$ git log --online
+0b4bbac (HEAD -> main, origin/main, origin/HEAD) doc: add README.md, xxxx
+ef9c290 🟢test1
+2937c96 🟢test2
+aa39123 🟧1A1 feat
+```
+(実際の出力と差し替え)
+
