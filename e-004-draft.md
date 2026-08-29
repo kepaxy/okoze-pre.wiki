@@ -19,6 +19,13 @@ For details, see [docs/features.md](...).
 | 🟧 | 1F | Built-in solving techniques |  |  |
 | 🟧 | 1G | Solver |  |  |
 
+## Development Workflow
+
+From this episode, I will develop each feature on a separate branch and
+use tests to track its implementation.
+
+See [docs/development.md](...) for details.
+
 ## Unfinished tests from the previous episode
 
 Here are the tasks left unfinished from the previous episode.
@@ -43,9 +50,7 @@ Here is what I'll implement this time.
 🔴 The image's aspect ratio is preserved.
 ```
 
-Starting with this episode, I'll configure a Ruleset so that I cannot push directly to the `main` branch.
-
-Changes will be made on a separate branch and merged into `main` through a Pull Request after the tests pass.
+Starting with this episode, I'll configure a Ruleset so that I cannot push directly to the main branch.
 
 The branch name for this episode will be `feat/paste-image`.
 
