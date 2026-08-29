@@ -1,9 +1,12 @@
-いよいよokoze本体の実装に入ります
+# Paste an Image into Canvas
+
+いよいよ okoze 本体の実装に入ります。
 
 ## Overall plan
 
-v0.1.0 で数独に対応する。実装予定機能はこれ。
-詳細は docs/features.md 
+v0.1.0 では数独に対応します。
+実装予定の機能は次のとおりです。
+詳細は [docs/features.md ](...)をご覧ください。
 
 | 🟧 | ID | Description | Implementation | Notes |
 | --- | --- | ------------------------------------------------------ | ---- | ---- |
@@ -17,9 +20,8 @@ v0.1.0 で数独に対応する。実装予定機能はこれ。
 
 ## Unfinished tests from the previous episode
 
-次は前回やり残した課題です。
-これは今回は実装しません。
-忘れない様にdoc/features.mdに書いておきます。
+前回やり残した課題です。
+今回は実装せず、忘れないように docs/features.md に記録しておきます。
 
     🟧 1B1 Canvas positioning
     🔴 The Canvas can fill the available window
@@ -28,7 +30,6 @@ v0.1.0 で数独に対応する。実装予定機能はこれ。
 ## This episode
 
 今回はこれを作ります。
-🟧は作成する機能です。🔴はテスト項目です。これを🟢にするのが目標です。(これは毎回書く？)
 
     🟧 1B2 Image import and display adjustment
     🔴 "paste"を実行するとcanvasにクリップボードのimageを表示する
@@ -50,11 +51,9 @@ and so on
 
 "git log --oneline -4 --reverse" の出力
 
-## Source code and live demo
+## Links
 
-- [source code](...)
-- [Live demo](...)
-(毎回同じ文言を並べるのも面倒なので簡潔にしたいです)
+[source code](...), [Live demo](...)
 
 ## Next step
 
