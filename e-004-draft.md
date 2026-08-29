@@ -171,12 +171,12 @@ The current Sudoku puzzle is just a 9×9 grid. If and when zooming or other feat
 ## Test results
 
 ```console
-08c0562 🟧 1B2 Image import and display adjustment
-b922a34 🟢 When "paste" is executed, the clipboard contents are pasted onto the canvas.
-d331483 🟢 Nothing happens if the clipboard does not contain an image.
-e54f5cc 🟢 The image is fit to the canvas size (the image is automatically scaled up or down; the canvas itself is not scaled).
-ad4ca4c 🟢 The image's aspect ratio is preserved.
-98a0f64 (HEAD -> main) 🟢 The image is centered on the canvas.
+cb0951d 🟧 1B2 Image import and display adjustment
+1bbdd52 🟢 When "paste" is executed, the clipboard contents are pasted onto the canvas.
+3215af6 🟢 Nothing happens if the clipboard does not contain an image.
+48e9e32 🟢 The image is fit to the canvas size (the image is automatically scaled up or down; the canvas itself is not scaled).
+58ddef0 🟢 The image's aspect ratio is preserved.
+faba506 (HEAD -> feat/paste-image) 🟢 The image is centered on the canvas.
 ```
 
 ## Links
