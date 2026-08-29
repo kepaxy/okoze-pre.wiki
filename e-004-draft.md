@@ -1,51 +1,53 @@
-連載4回目の概要です。レビューしてください
-
-----
-
 いよいよokoze本体の実装に入ります
-🔴 
-## 全体計画
+
+## Overall plan
 
 v0.1.0 で数独に対応する。実装予定機能はこれ。
 詳細は docs/features.md 
 
-| 🟧 | ID | 内容 | 実装 | 備考 |
-| -- | -- | -- | -- | -- |
-| 🟧 | 1A | 開発環境作成 | 🟢 |  |
-| 🟧 | 1B | 簡易プレイ機能 |  |  |
-| 🟧 | 1C | 問題の保存、再開 |  |  |
-| 🟧 | 1D | undo/redo |  |  |
-| 🟧 | 1E | 数独ルールの組み込み(完成/NGの判定ができる) |  |  |
-| 🟧 | 1F | 定石の組み込み(定石となっている解法を適用する) |  |  |
-| 🟧 | 1G | ソルバー機能(正解を導く。正解の数は0以上に対応) |  |  |
+| 🟧 | ID | Description | Implementation | Notes |
+| --- | --- | ------------------------------------------------------ | ---- | ---- |
+| 🟧 | 1A | Development environment | 🟢 |  |
+| 🟧 | 1B | Basic puzzle play |  |  |
+| 🟧 | 1C | Saving and resuming puzzles |  |  |
+| 🟧 | 1D | Undo/redo |  |  |
+| 🟧 | 1E | Sudoku rules |  |  |
+| 🟧 | 1F | Built-in solving techniques |  |  |
+| 🟧 | 1G | Solver |  |  |
 
-"🟧 1B"の前にグラフィクライブラリの評価と選定を行う予定です。
-v0.2.0 でスリザリーリンクに対応する。
-そのあとは未定ですが次の様なことを考えています
-- AIを利用してimageのデジタル化
--- ここはスマホのカメラで撮影したものであっても読み取ることはできそうですか？
--- 前提は印刷物です。手書きではありません。
--- 本を手で持って撮影するとページがカーブしているかもしれません
--- 本の綴じ部分は湾曲がきついし陰影がついて暗いかもしれません
-- plugin化
-- 別のパズルのpluginを作る
+## Unfinished tests from the previous episode
 
 次は前回やり残した課題です。
 これは今回は実装しません。
+忘れない様にdoc/features.mdに書いておきます。
 
-    🟧 1B1 Canvasの位置調整
+    🟧 1B1 Canvas positioning
     🔴 The Canvas can fill the available window
     🔴 The Canvas can be resized when the window size changes
 
-## 今回の実装計画
+## This episode
 
-    🟧 1B2 イメージの取り込みと表示調整
-    🔴 canvasにフォーカスして"paste"を実行するとcanvasにクリップボードのimageを表示する
+    🟧 1B2 Image import and display adjustment
+    🔴 "paste"を実行するとcanvasにクリップボードのimageを表示する
     🔴 クリップボードにimageがない場合は何も起きない
-    🔴 imageはcanvasの大きさにfitする(imageを拡大、縮小しcanvas本体はスケールしない)
+    🔴 imageはcanvasの大きさにfitする(imageを自動で拡大、縮小する。canvas本体はスケールしない)
     🔴 imageの縦横比は変化しない
 
-少しボリュームが少ない様な気もしますが、飛ばしすぎるといけないのでここまで。
+## 🔴 "paste"を実行するとcanvasにクリップボードのimageを表示する
 
-どうでしょうか？
+[実際に設計 → テスト → 実装]
+
+## 🔴 クリップボードにimageがない場合は何も起きない
+
+[実際に設計 → テスト → 実装]
+
+and so on
+
+## Test results
+
+"git log --oneline -4 --reverse" の出力
+
+## Next step
+
+    🟧 1B3 Puzzle frame drawing
 
