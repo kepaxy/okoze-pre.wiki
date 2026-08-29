@@ -27,6 +27,9 @@ v0.1.0 で数独に対応する。実装予定機能はこれ。
 
 ## This episode
 
+今回はこれを作ります。
+🟧は作成する機能です。🔴はテスト項目です。これを🟢にするのが目標です。(これは毎回書く？)
+
     🟧 1B2 Image import and display adjustment
     🔴 "paste"を実行するとcanvasにクリップボードのimageを表示する
     🔴 クリップボードにimageがない場合は何も起きない
@@ -47,7 +50,15 @@ and so on
 
 "git log --oneline -4 --reverse" の出力
 
+## Source code and live demo
+
+- [source code](...)
+- [Live demo](...)
+(毎回同じ文言を並べるのも面倒なので簡潔にしたいです)
+
 ## Next step
 
     🟧 1B3 Puzzle frame drawing
+
+貼り付けた画像の上に9x9のマス目を描きます
 
