@@ -7,7 +7,7 @@ It's finally time to start implementing okoze itself.
 v0.1.0 will support Sudoku.
 
 Here is the list of features planned for this version.
-For details, see [docs/features.md](...).
+For details, see [docs/features.md](https://github.com/kibi2/okoze/blob/main/docs/features.md).
 
 | 🟧 | ID | Description | Implementation | Notes |
 | --- | --- | ------------------------------------------------------ | ---- | ---- |
@@ -24,7 +24,7 @@ For details, see [docs/features.md](...).
 From this episode, I will develop each feature on a separate branch and
 use tests to track its implementation.
 
-See [docs/development.md](...) for details.
+See [docs/development.md](https://github.com/kibi2/okoze/blob/main/docs/development.md) for details.
 
 ## Unfinished tests from the previous episode
 
