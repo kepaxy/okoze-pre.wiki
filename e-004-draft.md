@@ -1,12 +1,13 @@
 # Paste an Image into Canvas
 
-いよいよ okoze 本体の実装に入ります。
+It's finally time to start implementing okoze itself.
 
 ## Overall plan
 
-v0.1.0 では数独に対応します。
-実装予定の機能は次のとおりです。
-詳細は [docs/features.md ](...)をご覧ください。
+v0.1.0 will support Sudoku.
+
+Here is the list of features planned for this version.
+For details, see [docs/features.md](...).
 
 | 🟧 | ID | Description | Implementation | Notes |
 | --- | --- | ------------------------------------------------------ | ---- | ---- |
@@ -20,44 +21,53 @@ v0.1.0 では数独に対応します。
 
 ## Unfinished tests from the previous episode
 
-前回やり残した課題です。
-今回は実装せず、忘れないように docs/features.md に記録しておきます。
+Here are the tasks left unfinished from the previous episode.
 
-    🟧 1B1 Canvas positioning
-    🔴 The Canvas can fill the available window
-    🔴 The Canvas can be resized when the window size changes
+I won't implement them this time. I'll record them in `docs/features.md` so I don't forget about them.
+
+```
+🟧 1B1 Canvas positioning
+🔴 The Canvas can fill the available window
+🔴 The Canvas can be resized when the window size changes
+```
 
 ## This episode
 
-今回はこれを作ります。
+Here is what I'll implement this time.
 
-    🟧 1B2 Image import and display adjustment
-    🔴 When "paste" is executed, the clipboard contents are pasted onto the canvas.
-    🔴 Nothing happens if the clipboard does not contain an image.
-    🔴 The image is fit to the canvas size (the image is automatically scaled up or down; the canvas itself is not scaled).
-    🔴 The image's aspect ratio is preserved.
+```
+🟧 1B2 Image import and display adjustment
+🔴 When "paste" is executed, the clipboard contents are pasted onto the canvas.
+🔴 Nothing happens if the clipboard does not contain an image.
+🔴 The image is fit to the canvas size (the image is automatically scaled up or down; the canvas itself is not scaled).
+🔴 The image's aspect ratio is preserved.
+```
 
+Starting with this episode, I'll configure a Ruleset so that I cannot push directly to the `main` branch.
 
-今回から main branch に直接 push できないように Rulesets を設定しておきます。
-変更は branch で行い、テストが通ったら Pull Request で main に取り込みます。
-今回の branch name は `feat/paste-image` とします。
+Changes will be made on a separate branch and merged into `main` through a Pull Request after the tests pass.
+
+The branch name for this episode will be `feat/paste-image`.
 
 ## 🔴 When "paste" is executed, the clipboard contents are pasted onto the canvas.
 
-テスト手順
-- スクリーンショットを撮り、クリップボードに貼り付ける(macの場合は⌘+Shift+5です)
-- okozeをactiveにしてpasteします(macの場合は⌘+vです)
-- スクリーンショットがcanvasに表示されることを確認する
+### Test procedure
 
-処理内容
-- pasteが実行されるとcanvasにクリップボードの中身を配置する
-- 配置位置は原点とする
-- スケールは1とする
+* Take a screenshot and put it on the clipboard (on a Mac, press ⌘+Shift+5).
+* Make okoze active and paste it (on a Mac, press ⌘+V).
+* Check that the screenshot is displayed on the canvas.
 
-CanvasのAPIはまだよく知りませんが、こんなもんでしょう。
-これでAIにcodeを作ってもらいます。
+### Implementation
 
-```main.js
+* When "paste" is executed, place the clipboard contents on the canvas.
+* Place it at the origin.
+* Use a scale of 1.
+
+I don't know much about the Canvas API yet, but this should be enough.
+
+I'll have AI generate the code for me.
+
+```javascript
 const canvas = document.getElementById("canvas");
 const ctx = canvas.getContext("2d");
 document.addEventListener("paste", (event) => {
@@ -71,28 +81,30 @@ document.addEventListener("paste", (event) => {
         image.src = URL.createObjectURL(file);
     }
 });
-
 ```
 
-空行は取り除きました。
-コードの内容はよくわからないのでAIに少し尋ねてみました。答えを簡単に書いておきます。
-詳しくはAIに尋ねてみてください。
+I removed the blank lines.
 
-- クリップボードは配列ですか: データの種類ごとに入るので複数入ることがあります
-- getAsFileは何が返ってきますか: スクリーンショットならFileオブジェクトが返ります
-- 再描画しても消えないのはなぜですか: Canvasが覚えているからです
-- クリップボードはブラウザ、OSに依存しないのですか: Web API が吸収します
-- APIのドキュメントはどこにありますか: https://developer.mozilla.org/en-US/docs/Web/API
+I didn't really understand the code, so I asked AI a few questions. Here are the answers in brief.
+If you want more details, ask AI.
 
-テストはgreenです。
+* **Is the clipboard an array?** Data is stored by type, so there can be multiple items.
+* **What does `getAsFile()` return?** A `File` object is returned for a screenshot.
+* **Why doesn't the image disappear when the canvas is redrawn?** Because the Canvas keeps the pixels that have been drawn.
+* **Is the clipboard mechanism independent of the browser and OS?** The Web API abstracts away the differences.
+* **Where can I find the API documentation?** [MDN Web API](https://developer.mozilla.org/en-US/docs/Web/API)
+
+The test passes.
 
 🟢 When "paste" is executed, the clipboard contents are pasted onto the canvas.
 
 ## 🔴 Nothing happens if the clipboard does not contain an image.
 
-テキストをcopyしてpasteしても何も起きません。codeでは `if (file)` の処理でしょうか？
-一応AIに聞いてみると、通常のfileをコピーするとFileが変える可能性があります、とのことです。
-fileをcopy & pasteしても何も起きませんが、一応安全サイドに修正してもらいます。
+Nothing happens when I copy and paste text. Is this because of the `if (file)` check?
+
+I asked AI just to make sure. Apparently, `getAsFile()` can return a `File` when a regular file is copied as well.
+
+Copying and pasting a file doesn't cause anything to happen in my test, but I'll make the check more explicit just to be safe.
 
 ```javascript
   if (item.type.startsWith("image/")) {
@@ -102,21 +114,23 @@ fileをcopy & pasteしても何も起きませんが、一応安全サイドに�
 
 ## 🔴 The image is fit to the canvas size (the image is automatically scaled up or down; the canvas itself is not scaled).
 
-AIに作ってもらいました。
+I asked AI to implement this.
 
 ```javascript
   ctx.drawImage(image, 0, 0, canvas.width, canvas.height);
 ```
 
-テストしてみるとうまく動いている様です。小さな画像と、大きな画像でテストしてみると良いです。
-拡大・縮小のアリゴリズムと端のピクセルがどう表示されるか気になるところです。
-しかしそういうアプリではないので見た目で問題なければOKです。
+It seems to work correctly.
+
+It would be a good idea to test both a small image and a large image.
+
+I'm curious about the scaling algorithm and how pixels at the edges are handled. However, this isn't an image-processing application, so I think it's fine as long as it looks OK.
 
 🟢 The image is fit to the canvas size (the image is automatically scaled up or down; the canvas itself is not scaled).
 
 ## 🔴 The image's aspect ratio is preserved.
 
-AIに作ってもらいました。
+I asked AI to implement this.
 
 ```javascript
   const scale = Math.min(
@@ -128,39 +142,52 @@ AIに作ってもらいました。
   ctx.drawImage(image, 0, 0, width, height);
 ```
 
-テストしてみるとうまく動いている様です。縦長画像と、横長画像でテストしてみると良いです。
+It seems to work correctly.
+
+It would be a good idea to test both a portrait image and a landscape image.
 
 🟢 The image's aspect ratio is preserved.
 
-画像が片側によってしまうのでセンタリングをしておきましょう。
+The image is now aligned to one side, so let's center it.
 
-🔴 画像を中央に表示する
+## 🔴 The image is centered on the canvas.
 
 ```javascript
   const xPos = (canvas.width - width) / 2;
   const yPos = (canvas.height - height) / 2;
   ctx.drawImage(image, xPos, yPos, width, height);
 ```
-うまくいきました。
 
-🟢 画像を中央に表示する
+It works.
 
-将来巨大パズルを取り込む時は画像の拡大とか移動の機能が必要になるかもしれません。
-ですが今の数独は9x9のマス目です。拡大などははいらない機能です。
-TODOリストに入れておくのも一つの方法ですが、不要な機能は登録しません。
-機能が必要になった時に登録します。
+🟢 The image is centered on the canvas.
+
+When we eventually need to import very large puzzles, we may need features for zooming and moving the image.
+
+One option would be to add these to the TODO list. However, I won't register features that aren't currently needed.
+
+The current Sudoku puzzle is just a 9×9 grid. If and when zooming or other features become necessary, I'll add them then.
 
 ## Test results
 
-"git log --oneline -4 --reverse" の出力をはる
+```console
+08c0562 🟧 1B2 Image import and display adjustment
+b922a34 🟢 When "paste" is executed, the clipboard contents are pasted onto the canvas.
+d331483 🟢 Nothing happens if the clipboard does not contain an image.
+e54f5cc 🟢 The image is fit to the canvas size (the image is automatically scaled up or down; the canvas itself is not scaled).
+ad4ca4c 🟢 The image's aspect ratio is preserved.
+98a0f64 (HEAD -> main) 🟢 The image is centered on the canvas.
+```
 
 ## Links
 
-[source code](...), [Live demo](...)
+[Source code](...), [Live demo](...)
 
 ## Next step
 
-    🟧 1B3 Puzzle frame drawing
+```
+🟧 1B3 Puzzle frame drawing
+```
 
-貼り付けた画像の上に9x9のマス目を描きます
+I'll draw a 9×9 grid over the pasted image.
 
