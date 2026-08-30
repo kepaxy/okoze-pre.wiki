@@ -7,10 +7,10 @@ It's finally time to start implementing okoze itself.
 v0.1.0 will support Sudoku.
 
 Here is the list of features planned for this version.
-For details, see [docs/features.md](https://github.com/kibi2/okoze/blob/main/docs/features.md).
+For details, see [`docs/features.md`](https://github.com/kibi2/okoze/blob/main/docs/features.md).
 
-| 🟧 | ID | Description | Implementation | Notes |
-| --- | --- | ------------------------------------------------------ | ---- | ---- |
+| 🟧 | ID | Description | Done | Notes |
+| :--: | --- | ------------------------------------------------------ | :--: | ---- |
 | 🟧 | 1A | Development environment | 🟢 |  |
 | 🟧 | 1B | Basic puzzle play |  |  |
 | 🟧 | 1C | Saving and resuming puzzles |  |  |
@@ -24,19 +24,25 @@ For details, see [docs/features.md](https://github.com/kibi2/okoze/blob/main/doc
 From this episode, I will develop each feature on a separate branch and
 use tests to track its implementation.
 
-See [docs/development.md](https://github.com/kibi2/okoze/blob/main/docs/development.md) for details.
+See [`docs/development.md`](https://github.com/kibi2/okoze/blob/main/docs/development.md) for details.
 
 ## Unfinished tests from the previous episode
 
-Here are the tasks left unfinished from the previous episode.
+A couple of tests from the previous episode are still unfinished.
 
-I won't implement them this time. I'll record them in `docs/features.md` so I don't forget about them.
+I am not going to work on them yet. I have recorded them in `docs/feature.md` so they will not be forgotten.
 
-```
+The reason is simple: web development is not my strong point. Rather than spending too much time on an area I am less familiar with, I would rather move on to something I know better and make progress there first.
+
+The unfinished tests are:
+
+```text
 🟧 1B1 Canvas positioning
 🔴 The Canvas can fill the available window
 🔴 The Canvas can be resized when the window size changes
 ```
+
+I will come back to these tests later.
 
 ## This episode
 
@@ -88,8 +94,6 @@ document.addEventListener("paste", (event) => {
 });
 ```
 
-I removed the blank lines.
-
 I didn't really understand the code, so I asked AI a few questions. Here are the answers in brief.
 If you want more details, ask AI.
 
@@ -129,8 +133,6 @@ It seems to work correctly.
 
 It would be a good idea to test both a small image and a large image.
 
-I'm curious about the scaling algorithm and how pixels at the edges are handled. However, this isn't an image-processing application, so I think it's fine as long as it looks OK.
-
 🟢 The image is fit to the canvas size (the image is automatically scaled up or down; the canvas itself is not scaled).
 
 ## 🔴 The image's aspect ratio is preserved.
@@ -154,6 +156,7 @@ It would be a good idea to test both a portrait image and a landscape image.
 🟢 The image's aspect ratio is preserved.
 
 The image is now aligned to one side, so let's center it.
+テストを追加します。
 
 ## 🔴 The image is centered on the canvas.
 
@@ -186,7 +189,7 @@ faba506 (HEAD -> feat/paste-image) 🟢 The image is centered on the canvas.
 
 ## Links
 
-[Source code](...), [Live demo](...)
+[Source code](https://github.com/kibi2/okoze/tree/episode-004), [Live demo](https://kibi2.github.io/okoze/episode-004/)
 
 ## Next step
 
