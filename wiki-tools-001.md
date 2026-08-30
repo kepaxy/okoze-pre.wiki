@@ -1,15 +1,10 @@
 # Publishing an Episode as a Web App with GitHub Pages
 
-    🟧tag "episode-*" がついたcodeをGitHub Pagesにlive demoとして公開する
-    🔴repositoryにtag "episode-*" をつけてpushするとGitHub Pages "live-demo/episode-*" にlive demoを配布する
-    🔴live demoとtagが同期する
-    🔴同時に"live-demo"にindexを作成する
-
 The source code for each episode is stored in the Git repository and marked with a Git tag.
 
 For example:
 
-    episode-001
+    episode-003
 
 I would like readers to be able not only to read the source code, but also to actually run the application corresponding to each episode.
 
@@ -36,6 +31,29 @@ For example:
 The Wiki article can then contain links to both the source code and the live application.
 
 A reader can read the article, inspect the source code, and try the application.
+
+## feature and test case
+
+    🟧tag "episode-*" がついたcodeをGitHub Pagesにlive demoとして公開する
+    🔴repositoryにtag "episode-*" をつけるとGitHub Pages "live-demo/episode-*" にokozeを配布する
+    🔴配布する内容はtag が参照しているcode
+    🔴repositoryからtag "episode-*" を削除するとGitHub Pages "live-demo/episode-*" も削除する
+    🔴配布と同時に"live-demo"にindexを作成する
+
+これをAIに作ってもらいます。
+GitHub Actions に関して私は全くの素人です。
+
+こちらの作りたいものを示してAIに作ってもらう
+AIが作ったものをテストし不具合があれば直してもらう
+これの繰り返しでGitHub Actionsが完成しました
+
+codeの内容は[`github/workflows/deploy-pages.yml`]()を参照してください。
+codeの内容を解説するには私はまだ技術不足です。
+
+改善したい内容を書き出しておきます
+    🔴このepisodeで実装の対象となった機能と、greenになったテスト項目一覧を表示したい
+
+
 
 ## Why Not Just Publish the Current Version?
 
