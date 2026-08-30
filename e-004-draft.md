@@ -10,7 +10,7 @@ Here is the list of features planned for this version.
 For details, see [`docs/features.md`](https://github.com/kibi2/okoze/blob/main/docs/features.md).
 
 | 🟧 | ID | Description | Done | Notes |
-| :--: | --- | ------------------------------------------------------ | :--: | ---- |
+| :-: | --- | --- | :-: | --- |
 | 🟧 | 1A | Development environment | 🟢 |  |
 | 🟧 | 1B | Basic puzzle play |  |  |
 | 🟧 | 1C | Saving and resuming puzzles |  |  |
@@ -21,8 +21,7 @@ For details, see [`docs/features.md`](https://github.com/kibi2/okoze/blob/main/d
 
 ## Development Workflow
 
-From this episode, I will develop each feature on a separate branch and
-use tests to track its implementation.
+From this episode onward, I will develop each feature on a separate branch and use tests to track its implementation.
 
 See [`docs/development.md`](https://github.com/kibi2/okoze/blob/main/docs/development.md) for details.
 
@@ -30,9 +29,10 @@ See [`docs/development.md`](https://github.com/kibi2/okoze/blob/main/docs/develo
 
 A couple of tests from the previous episode are still unfinished.
 
-I am not going to work on them yet. I have recorded them in `docs/feature.md` so they will not be forgotten.
+I am not going to work on them yet. I have recorded them in `docs/features.md` so they will not be forgotten.
 
-The reason is simple: web development is not my strong point. Rather than spending too much time on an area I am less familiar with, I would rather move on to something I know better and make progress there first.
+> [!NOTE]
+> Web development is not my strong point. Rather than spending too much time in an area I am less familiar with, I would rather move on to something I know better and make progress there first.
 
 The unfinished tests are:
 
@@ -48,17 +48,13 @@ I will come back to these tests later.
 
 Here is what I'll implement this time.
 
-```
+```text
 🟧 1B2 Image import and display adjustment
 🔴 When "paste" is executed, the clipboard contents are pasted onto the canvas.
 🔴 Nothing happens if the clipboard does not contain an image.
 🔴 The image is fit to the canvas size (the image is automatically scaled up or down; the canvas itself is not scaled).
 🔴 The image's aspect ratio is preserved.
 ```
-
-Starting with this episode, I'll configure a Ruleset so that I cannot push directly to the main branch.
-
-The branch name for this episode will be `feat/paste-image`.
 
 ## 🔴 When "paste" is executed, the clipboard contents are pasted onto the canvas.
 
@@ -116,7 +112,7 @@ I asked AI just to make sure. Apparently, `getAsFile()` can return a `File` when
 Copying and pasting a file doesn't cause anything to happen in my test, but I'll make the check more explicit just to be safe.
 
 ```javascript
-  if (item.type.startsWith("image/")) {
+if (item.type.startsWith("image/")) {
 ```
 
 🟢 Nothing happens if the clipboard does not contain an image.
@@ -126,12 +122,15 @@ Copying and pasting a file doesn't cause anything to happen in my test, but I'll
 I asked AI to implement this.
 
 ```javascript
-  ctx.drawImage(image, 0, 0, canvas.width, canvas.height);
+ctx.drawImage(image, 0, 0, canvas.width, canvas.height);
 ```
 
 It seems to work correctly.
 
-It would be a good idea to test both a small image and a large image.
+> [!TIP]
+> It is a good idea to test both a small image and a large image.
+
+The scaling algorithm and how pixels at the edges are handled are interesting details, but this is not an image-processing application. If the result looks fine, that is good enough for now.
 
 🟢 The image is fit to the canvas size (the image is automatically scaled up or down; the canvas itself is not scaled).
 
@@ -140,41 +139,44 @@ It would be a good idea to test both a small image and a large image.
 I asked AI to implement this.
 
 ```javascript
-  const scale = Math.min(
-      canvas.width / image.width,
-      canvas.height / image.height
-  );
-  const width = image.width * scale;
-  const height = image.height * scale;
-  ctx.drawImage(image, 0, 0, width, height);
+const scale = Math.min(
+    canvas.width / image.width,
+    canvas.height / image.height
+);
+const width = image.width * scale;
+const height = image.height * scale;
+ctx.drawImage(image, 0, 0, width, height);
 ```
 
 It seems to work correctly.
 
-It would be a good idea to test both a portrait image and a landscape image.
+> [!TIP]
+> It is a good idea to test both a portrait image and a landscape image.
 
 🟢 The image's aspect ratio is preserved.
 
 The image is now aligned to one side, so let's center it.
-テストを追加します。
 
 ## 🔴 The image is centered on the canvas.
 
+I asked AI to implement this.
+
 ```javascript
-  const xPos = (canvas.width - width) / 2;
-  const yPos = (canvas.height - height) / 2;
-  ctx.drawImage(image, xPos, yPos, width, height);
+const xPos = (canvas.width - width) / 2;
+const yPos = (canvas.height - height) / 2;
+ctx.drawImage(image, xPos, yPos, width, height);
 ```
 
 It works.
 
 🟢 The image is centered on the canvas.
 
-When we eventually need to import very large puzzles, we may need features for zooming and moving the image.
-
-One option would be to add these to the TODO list. However, I won't register features that aren't currently needed.
-
-The current Sudoku puzzle is just a 9×9 grid. If and when zooming or other features become necessary, I'll add them then.
+> [!NOTE]
+> When we eventually need to import very large puzzles, we may need features for zooming and moving the image.
+>
+> One option would be to add these to the TODO list. However, I won't register features that aren't currently needed.
+>
+> The current Sudoku puzzle is just a 9×9 grid. If and when zooming or other features become necessary, I'll add them then.
 
 ## Test results
 
@@ -193,7 +195,7 @@ faba506 (HEAD -> feat/paste-image) 🟢 The image is centered on the canvas.
 
 ## Next step
 
-```
+```text
 🟧 1B3 Puzzle frame drawing
 ```
 
